@@ -1,19 +1,7 @@
-# Safe Urban Perception and Planning
+# Safe Urban Perception
 
-Perception-driven analytics for safer urban mobility.
+Perception work aimed at people in city traffic — especially pedestrians — so planning and safety systems see what matters.
 
-## Focus
+Centers on attention-enhanced segmentation and related vision models for dense urban scenes.
 
-Attention-enhanced pedestrian segmentation and related perception work that supports safer planning around people in city environments.
-
-## Approach
-
-Computer-vision models for urban scenes, with emphasis on pedestrians and safety-critical perception.
-
-## Stack
-
-Python · deep learning · computer vision
-
-## Goal
-
-Better signal for systems that plan or evaluate safety in dense urban traffic.
+**Skills:** computer vision · deep learning · urban mobility · Python
